@@ -115,7 +115,7 @@ const PricingSection = () => {
         "AI Retouch, Upscaler and more",
       ],
       featured: true,
-      planId: "cplan_2ywZwXjYQQipWYxjCmFZCgCgsTZ",
+      planId: "cplan_31G950TEBlXx6CBdxcQR6XAkk7W",
       buttonText: "Upgrade to Pro",
     },
   ];

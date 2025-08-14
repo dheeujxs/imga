@@ -1,0 +1,14 @@
+<svg width="160" height="80" viewBox="0 0 160 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="textGradient" x1="0" y1="0" x2="100%" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+  </defs>
+  
+  <path d="M20 40C20 26.1929 31.1929 15 45 15H65C78.8071 15 90 26.1929 90 40V40C90 53.8071 78.8071 65 65 65H45C31.1929 65 20 53.8071 20 40V40Z" fill="url(#textGradient)" fill-opacity="0.15"/>
+  
+  <text x="80" y="50" font-family="'Inter', sans-serif" font-size="42" font-weight="700" text-anchor="middle" fill="url(#textGradient)">
+    imga
+  </text>
+</svg>

@@ -26,9 +26,9 @@ export default function Header() {
       <div className="backdrop-blur-md bg-white/10 border border-white/20 rounded-full px-8 py-3 flex items-center justify-between gap-8">
         {/* Logo */}
         <Link href="/" className="mr-10 md:mr-20">
-          <Image
-            src="/logo-text.png"
-            alt="Pixxel Logo"
+         <Image
+            src="/logo.svg"
+            alt="image Logo"
             className="min-w-24 object-cover"
             width={96}
             height={24}
